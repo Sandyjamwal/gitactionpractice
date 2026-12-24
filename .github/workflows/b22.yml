@@ -4,7 +4,7 @@ on:
     brnanches:
       - main
 
-job:
+jobs:
   build:
     runs-on: ubuntu-latest
     steps:
