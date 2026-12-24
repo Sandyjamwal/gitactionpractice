@@ -14,8 +14,11 @@ jobs:
          git clone https://github.com/Sandyjamwal/gitactionpractice.git
          cd gitactionpractice
 
-      - name: docker version
-        run: docker --version
+      - name: create docker image
+        run: |
+          docker build -t my-php-app .
+          docker images
+          docker ps
         
 
 
