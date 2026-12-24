@@ -17,8 +17,11 @@ jobs:
         run: |
           cd gitactionpractice
           docker build -t my-php-app .
+      
+      -name: tag docker image
+        run: |
+          docker tag my-php-app 967226343528.dkr.ecr.ap-south-1.amazonaws.com/b22:latest
           docker images
-          docker ps
         
 
 
