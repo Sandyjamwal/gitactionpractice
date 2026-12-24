@@ -7,10 +7,12 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-    steps:
-      - name: git clone
-        run : git clone https://github.com/Sandyjamwal/gitactionpractice.git
 
-        -name : verify
-        run : ls -la
+    steps:
+      - name: Git clone
+        run: git clone https://github.com/Sandyjamwal/gitactionpractice.git
+
+      - name: Verify
+        run: ls -la
+
 
