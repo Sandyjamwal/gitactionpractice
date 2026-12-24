@@ -1,8 +1,16 @@
 name: My First Workflow
-on: workflow_dispatch
-jobs:
-  Addition:
+on: 
+  push:
+    brnanches:
+      - main
+
+job:
+  build:
     runs-on: ubuntu-latest
     steps:
-     - name: Addition
-       run: expr 2 + 3
+      - name: git clone
+        run : git clone https://github.com/Sandyjamwal/gitactionpractice.git
+
+        -name : verify
+        run : ls -la
+
