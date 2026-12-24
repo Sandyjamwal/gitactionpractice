@@ -1,26 +1,26 @@
+
 name: My First Workflow
-on: 
+
+on:
   push:
-    brnanches:
+    branches:
       - main
 
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
-      - name: Git clone
+      - name: git clone repo
         run: |
-         git clone https://github.com/Sandyjamwal/gitactionpractice.git
-         
+          git clone https://github.com/Sandyjamwal/gitactionpractice.git
+
       - name: create docker image
         run: |
           cd gitactionpractice
           docker build -t my-php-app .
-      
-      -name: tag docker image
+
+      - name: tag docker image
         run: |
           docker tag my-php-app 967226343528.dkr.ecr.ap-south-1.amazonaws.com/b22:latest
           docker images
-        
-
-
