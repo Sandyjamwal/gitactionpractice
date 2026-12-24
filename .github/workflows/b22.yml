@@ -12,10 +12,10 @@ jobs:
       - name: Git clone
         run: |
          git clone https://github.com/Sandyjamwal/gitactionpractice.git
-         cd gitactionpractice
-
+         
       - name: create docker image
         run: |
+          cd gitactionpractice
           docker build -t my-php-app .
           docker images
           docker ps
