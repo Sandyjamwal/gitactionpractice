@@ -33,7 +33,7 @@ jobs:
         with:
           context: .
           push: true
-          tags: 967226343528.dkr.ecr.ap-south-1.amazonaws.com/b22:v1.0.0
+          tags: 967226343528.dkr.ecr.ap-south-1.amazonaws.com/b22-test:v1.0.0
 
 
 
